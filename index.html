@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueFix — tools for the people on watch</title>
+<meta name="description" content="TrueFix builds offline-first tools for seafarers: TrueFix (spoof-resistant marine positioning), Rules of the Road (COLREGs trainer) and Indecks (maritime news, circulars and inspection prep). By Abhishek Shantaram Patel.">
+<meta property="og:title" content="TrueFix — True position. True rules. True readiness.">
+<meta property="og:description" content="Offline-first tools for the people on watch, built by a serving navigating officer.">
+<meta property="og:image" content="https://thetruefix.in/truefix-feature.png">
+<link rel="icon" href="truefix-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#04101F}
+a{color:#5CC8FF}a:hover{color:#A9E3FF}
+@keyframes sweep{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{transform:scale(.4);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+@keyframes wave{to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-14px) rotate(-4deg)}}
+@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes drift{to{transform:translate(-40px,26px)}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.card{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(0,0,0,.45);border-color:rgba(92,200,255,.55)!important}
+.card:hover .shot{transform:scale(1.04)}
+.shot{transition:transform .6s ease}
+.btn{transition:transform .2s ease,background .2s ease}.btn:hover{transform:translateY(-2px)}
+@media (max-width:760px){.hide-sm{display:none!important}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="min-height:100vh;background:#04101F;color:#E6F1FF;font-family:Inter,system-ui,sans-serif;overflow:hidden">
+
+<!-- NAV -->
+<header style="position:relative;z-index:5;max-width:1240px;margin:0 auto;padding:22px 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+  <a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#FFFFFF">
+    <img src="truefix-icon.png" alt="" style="width:42px;height:42px;border-radius:11px">
+    <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.3px">true<span style="color:#38B6FF">fix</span></span>
+  </a>
+  <nav style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">
+    <a href="#vision" style="color:#B8C9E0;text-decoration:none;font-size:15px;font-weight:500;padding:10px 14px">Vision</a>
+    <a href="#apps" style="color:#B8C9E0;text-decoration:none;font-size:15px;font-weight:500;padding:10px 14px">Apps</a>
+    <a href="#founder" style="color:#B8C9E0;text-decoration:none;font-size:15px;font-weight:500;padding:10px 14px">Founder</a>
+    <a class="btn" href="#contact" style="color:#04101F;background:#5CC8FF;text-decoration:none;font-size:15px;font-weight:700;padding:11px 20px;border-radius:999px">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="top" style="position:relative;max-width:1240px;margin:0 auto;padding:56px 28px 150px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+  <div style="position:absolute;top:-180px;left:-200px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(20,99,216,.35),rgba(4,16,31,0) 70%);animation:drift 9s ease-in-out infinite alternate" aria-hidden="true"></div>
+  <div style="position:relative;flex:1 1 520px;min-width:0">
+    <p class="rise" style="margin:0 0 18px;display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:2.4px;text-transform:uppercase;color:#5CC8FF;border:1px solid rgba(92,200,255,.35);padding:8px 14px;border-radius:999px"><span style="width:8px;height:8px;border-radius:50%;background:#3DDC97;animation:blink 1.6s infinite"></span>Made at sea · for seafarers</p>
+    <h1 class="rise" style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(44px,6.2vw,84px);line-height:1.02;letter-spacing:-2px;animation-delay:.1s">True position.<br>True rules.<br><span style="color:#5CC8FF">True readiness.</span></h1>
+    <p class="rise" style="margin:28px 0 0;max-width:560px;font-size:19px;line-height:1.65;color:#B8C9E0;animation-delay:.25s">TrueFix builds honest, offline-first tools for the people on watch: to trust the ship's position, to know the Collision Regulations by heart, and to meet every inspection ready. Designed by a serving navigating officer, from real watches on real ships.</p>
+    <div class="rise" style="margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;animation-delay:.4s">
+      <a class="btn" href="#apps" style="text-decoration:none;background:#5CC8FF;color:#04101F;font-weight:700;font-size:16px;padding:16px 28px;border-radius:14px">Explore the apps</a>
+      <a class="btn" href="#vision" style="text-decoration:none;background:rgba(255,255,255,.06);color:#E6F1FF;font-weight:600;font-size:16px;padding:16px 28px;border-radius:14px;border:1px solid rgba(255,255,255,.14)">Our vision</a>
+    </div>
+  </div>
+  <!-- radar -->
+  <div class="hide-sm" style="position:relative;flex:0 0 460px;height:460px" aria-hidden="true">
+    <div style="position:absolute;inset:0;border-radius:50%;border:1px solid rgba(92,200,255,.28);background:radial-gradient(circle,rgba(14,58,99,.55),rgba(4,16,31,.2) 70%)"></div>
+    <div style="position:absolute;inset:70px;border-radius:50%;border:1px solid rgba(92,200,255,.2)"></div>
+    <div style="position:absolute;inset:140px;border-radius:50%;border:1px solid rgba(92,200,255,.16)"></div>
+    <div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(92,200,255,.14)"></div>
+    <div style="position:absolute;top:50%;left:0;right:0;height:1px;background:rgba(92,200,255,.14)"></div>
+    <div style="position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(92,200,255,0) 0deg,rgba(92,200,255,0) 300deg,rgba(92,200,255,.45) 360deg);animation:sweep 4.5s linear infinite"></div>
+    <div style="position:absolute;left:28%;top:30%;width:10px;height:10px;border-radius:50%;background:#3DDC97;box-shadow:0 0 16px #3DDC97;animation:blink 4.5s infinite"></div>
+    <div style="position:absolute;left:68%;top:62%;width:9px;height:9px;border-radius:50%;background:#FF8A3D;box-shadow:0 0 16px #FF8A3D;animation:blink 4.5s 1.4s infinite"></div>
+    <div style="position:absolute;left:60%;top:22%;width:8px;height:8px;border-radius:50%;background:#5CC8FF;box-shadow:0 0 14px #5CC8FF;animation:blink 4.5s 2.6s infinite"></div>
+    <div style="position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#FFFFFF;box-shadow:0 0 24px rgba(255,255,255,.8)"></div>
+    <div style="position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:2px solid rgba(92,200,255,.6);animation:pulse 2.6s ease-out infinite"></div>
+    <div style="position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:2px solid rgba(92,200,255,.6);animation:pulse 2.6s 1.3s ease-out infinite"></div>
+    <svg style="position:absolute;right:-10px;top:-24px;width:120px;height:120px;animation:float 6s ease-in-out infinite" viewBox="0 0 120 120"><g fill="none" stroke="#CFE9FF" stroke-width="3" stroke-linejoin="round"><rect x="46" y="46" width="28" height="28" rx="5" fill="#0E3A63"/><rect x="8" y="50" width="34" height="20" rx="3"/><rect x="78" y="50" width="34" height="20" rx="3"/><path d="M42 60h4M74 60h4M60 74v12"/></g><path d="M48 100a16 16 0 0 1 24 0M42 110a26 26 0 0 1 36 0" fill="none" stroke="#38B6FF" stroke-width="3" stroke-linecap="round"/></svg>
+  </div>
+  <!-- waves -->
+  <div style="position:absolute;left:0;right:0;bottom:0;height:110px;overflow:hidden" aria-hidden="true">
+    <svg style="position:absolute;bottom:0;left:0;width:200%;height:110px;animation:wave 14s linear infinite" viewBox="0 0 2880 110" preserveAspectRatio="none"><path d="M0 60 Q 180 20 360 60 T 720 60 T 1080 60 T 1440 60 T 1800 60 T 2160 60 T 2520 60 T 2880 60 V110 H0Z" fill="rgba(20,99,216,.28)"/></svg>
+    <svg style="position:absolute;bottom:0;left:0;width:200%;height:80px;animation:wave 9s linear infinite reverse" viewBox="0 0 2880 80" preserveAspectRatio="none"><path d="M0 40 Q 240 10 480 40 T 960 40 T 1440 40 T 1920 40 T 2400 40 T 2880 40 V80 H0Z" fill="rgba(56,182,255,.22)"/></svg>
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision" style="background:#071A31;padding:110px 28px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="margin:0;font-size:13px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:#5CC8FF">The vision</p>
+    <h2 style="margin:14px 0 0;max-width:880px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-1px">Every officer of the watch deserves tools they can trust, even far from shore.</h2>
+    <p style="margin:24px 0 0;max-width:820px;font-size:18px;line-height:1.7;color:#B8C9E0">Ships rely on satellite positioning that can be jammed or spoofed. Young officers learn the Collision Regulations from paper and memory. Circulars, notices and inspection standards change every week, scattered across dozens of websites. TrueFix exists to close those gaps with software built around the bridge: clear, honest about its limits, and working offline in mid-ocean.</p>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px">
+      <div class="card" style="background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:32px">
+        <div style="width:56px;height:56px;border-radius:16px;background:rgba(92,200,255,.14);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5CC8FF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg></div>
+        <h3 style="margin:22px 0 10px;font-family:'Space Grotesk',sans-serif;font-size:24px">Trust the fix</h3>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#B8C9E0">Know when the position can be believed. GNSS integrity checks, interference awareness and a bridge display that warns before a wrong fix becomes a wrong course.</p>
+      </div>
+      <div class="card" style="background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:32px">
+        <div style="width:56px;height:56px;border-radius:16px;background:rgba(61,220,151,.14);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DDC97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6M8 11h6"/></svg></div>
+        <h3 style="margin:22px 0 10px;font-family:'Space Grotesk',sans-serif;font-size:24px">Know the Rules</h3>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#B8C9E0">Learn the COLREGs the way they are used: rule by rule, then on a 3D bridge with radar, chart and traffic, judged by an examiner who cites the Rule.</p>
+      </div>
+      <div class="card" style="background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:32px">
+        <div style="width:56px;height:56px;border-radius:16px;background:rgba(255,138,61,.14);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div>
+        <h3 style="margin:22px 0 10px;font-family:'Space Grotesk',sans-serif;font-size:24px">Be inspection-ready</h3>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#B8C9E0">Every new circular and notice in one place, with checklists and prep for SIRE 2.0, Port State Control and vetting, so the ship is ready before the inspector arrives.</p>
+      </div>
+    </div>
+    <div style="margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px">
+      <div style="border-top:2px solid #5CC8FF;padding-top:18px"><h4 style="margin:0 0 8px;font-size:17px">Offline-first</h4><p style="margin:0;font-size:15px;line-height:1.6;color:#9FB3CC">Built for ships with little or no internet. The core works at sea.</p></div>
+      <div style="border-top:2px solid #3DDC97;padding-top:18px"><h4 style="margin:0 0 8px;font-size:17px">Honest by design</h4><p style="margin:0;font-size:15px;line-height:1.6;color:#9FB3CC">Clear about what a tool can and cannot tell you. Training aids say so.</p></div>
+      <div style="border-top:2px solid #FF8A3D;padding-top:18px"><h4 style="margin:0 0 8px;font-size:17px">From the bridge</h4><p style="margin:0;font-size:15px;line-height:1.6;color:#9FB3CC">Every feature starts as a real problem met on a real watch.</p></div>
+      <div style="border-top:2px solid #B49CFF;padding-top:18px"><h4 style="margin:0 0 8px;font-size:17px">Your data stays yours</h4><p style="margin:0;font-size:15px;line-height:1.6;color:#9FB3CC">Records and checklists are kept on your own phone.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPS -->
+<section id="apps" style="padding:110px 28px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="margin:0;font-size:13px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:#5CC8FF">The apps</p>
+    <h2 style="margin:14px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-1px">Three apps. One watch.</h2>
+
+    <!-- TrueFix -->
+    <article class="card" style="margin-top:52px;display:flex;flex-wrap:wrap;background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:28px;overflow:hidden">
+      <div style="flex:1 1 520px;min-width:0;overflow:hidden;background:#0A2A6B;display:flex;align-items:center"><img class="shot" src="truefix-feature.png" alt="TrueFix feature graphic: spoof-resistant marine positioning" style="display:block;width:100%;height:auto;aspect-ratio:1024/500"></div>
+      <div style="flex:1 1 400px;min-width:0;padding:40px">
+        <div style="display:flex;align-items:center;gap:14px"><img src="truefix-icon.png" alt="" style="width:56px;height:56px;border-radius:14px"><div><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px">TrueFix</h3><p style="margin:2px 0 0;font-size:14px;color:#3DDC97;font-weight:600">Live on Google Play</p></div></div>
+        <p style="margin:20px 0 0;font-size:17px;line-height:1.65;color:#B8C9E0">Spoof-resistant marine positioning. TrueFix watches the satellite signal itself and tells you when the fix should not be trusted.</p>
+        <ul style="margin:18px 0 0;padding:0 0 0 20px;font-size:15px;line-height:1.9;color:#D3E2F5"><li>GNSS integrity, with spoofing and jamming detection</li><li>Interference map and threat watch with alarms</li><li>Bridge display, heading calibration, anchor watch and MOB</li></ul>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.cadetship.portablegnss" style="margin-top:26px;display:inline-block;text-decoration:none;background:#5CC8FF;color:#04101F;font-weight:700;font-size:15px;padding:14px 24px;border-radius:12px">Get it on Google Play</a>
+      </div>
+    </article>
+
+    <!-- Rules of the Road -->
+    <article class="card" style="margin-top:28px;display:flex;flex-wrap:wrap-reverse;background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:28px;overflow:hidden">
+      <div style="flex:1 1 400px;min-width:0;padding:40px">
+        <div style="display:flex;align-items:center;gap:14px"><img src="ror-icon.png" alt="" style="width:56px;height:56px;border-radius:14px"><div><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px">Rules of the Road</h3><p style="margin:2px 0 0;font-size:14px;color:#FFB86B;font-weight:600">In testing on Google Play</p></div></div>
+        <p style="margin:20px 0 0;font-size:17px;line-height:1.65;color:#B8C9E0">The COLREGs, stage by stage, and a 3D bridge to keep a watch on. Learn each Rule, then take the con and act by it.</p>
+        <ul style="margin:18px 0 0;padding:0 0 0 20px;font-size:15px;line-height:1.9;color:#D3E2F5"><li>Rule 1 to Annex IV, read, drilled and sailed</li><li>Radar with target plotting, electronic chart, day, night and fog</li><li>Voyages, ship handling, casualty files and an examiner</li></ul>
+        <div style="margin-top:22px;display:flex;gap:12px"><img src="ror-bridge.png" alt="The 3D bridge in Rules of the Road" style="width:48%;border-radius:12px;aspect-ratio:2/1;object-fit:cover"><img src="ror-radar.png" alt="Radar with plotted targets in Rules of the Road" style="width:48%;border-radius:12px;aspect-ratio:2/1;object-fit:cover"></div>
+      </div>
+      <div style="flex:1 1 520px;min-width:0;overflow:hidden;background:#0E1621;display:flex;align-items:center"><img class="shot" src="ror-feature.png" alt="Rules of the Road feature graphic: a tanker at sea" style="display:block;width:100%;height:auto;aspect-ratio:1024/500"></div>
+    </article>
+
+    <!-- Indecks -->
+    <article class="card" style="margin-top:28px;display:flex;flex-wrap:wrap;background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:28px;overflow:hidden">
+      <div style="flex:1 1 520px;min-width:0;overflow:hidden;background:#0A2647;display:flex;align-items:center"><img class="shot" src="indecks-feature.png" alt="Indecks feature graphic" style="display:block;width:100%;height:auto;aspect-ratio:1024/500"></div>
+      <div style="flex:1 1 400px;min-width:0;padding:40px">
+        <div style="display:flex;align-items:center;gap:14px"><img src="indecks-icon.png" alt="" style="width:56px;height:56px;border-radius:14px"><div><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px">Indecks</h3><p style="margin:2px 0 0;font-size:14px;color:#FFB86B;font-weight:600">In testing on Google Play</p></div></div>
+        <p style="margin:20px 0 0;font-size:17px;line-height:1.65;color:#B8C9E0">Maritime news, circulars and inspection prep in one app. Know what changed this week and what the next inspector will ask.</p>
+        <ul style="margin:18px 0 0;padding:0 0 0 20px;font-size:15px;line-height:1.9;color:#D3E2F5"><li>Circulars from flag states, MoUs, class and DG Shipping</li><li>SIRE 2.0, PSC and vetting prep, rounds and checklists</li><li>INDoS and certificate checks, saved as PDF</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section id="founder" style="background:#071A31;padding:110px 28px">
+  <div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+    <div style="flex:1 1 380px;min-width:0">
+      <p style="margin:0;font-size:13px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:#5CC8FF">The founder</p>
+      <h2 style="margin:14px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-1px">Abhishek Shantaram Patel</h2>
+      <p style="margin:12px 0 0;font-size:18px;color:#5CC8FF;font-weight:600">Third Officer · Officer in Charge of a Navigational Watch</p>
+      <p style="margin:24px 0 0;font-size:17px;line-height:1.7;color:#B8C9E0">A navigating officer who builds the tools he wished he had on the bridge. Sea time from a cadetship with the Shipping Corporation of India across an oil tanker, an LNG carrier and a DP2 anchor-handling vessel shaped every TrueFix app: watchkeeping, radar and ECDIS, COLREGs compliance and safety come first.</p>
+    </div>
+    <div style="flex:1 1 440px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+      <div class="card" style="background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px"><p style="margin:0;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#FFB86B">Award</p><p style="margin:8px 0 0;font-size:17px;font-weight:600;line-height:1.4">Kongsberg Young Entrepreneur Award</p></div>
+      <div class="card" style="background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px"><p style="margin:0;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#3DDC97">Safety</p><p style="margin:8px 0 0;font-size:17px;font-weight:600;line-height:1.4">Shell Partner in Safety representative for junior officers</p></div>
+      <div class="card" style="background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px"><p style="margin:0;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#5CC8FF">Training</p><p style="margin:8px 0 0;font-size:17px;font-weight:600;line-height:1.4">Academic Topper and Overall Best Cadet, MTI Powai, 2019</p></div>
+      <div class="card" style="background:#0B2340;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px"><p style="margin:0;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#B49CFF">Writing</p><p style="margin:8px 0 0;font-size:17px;font-weight:600;line-height:1.4">Prime Minister's Young Authors Award, 2021</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding:110px 28px 80px">
+  <div style="max-width:1240px;margin:0 auto;border-radius:32px;padding:64px 48px;background:linear-gradient(135deg,#0E3A63,#1463D8);position:relative;overflow:hidden">
+    <div style="position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;border:2px solid rgba(255,255,255,.18);animation:pulse 5s ease-out infinite" aria-hidden="true"></div>
+    <p style="position:relative;margin:0;font-size:13px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:#CFE9FF">Contact</p>
+    <h2 style="position:relative;margin:14px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(30px,4vw,48px);line-height:1.1;letter-spacing:-1px;color:#FFFFFF">Questions, feedback or partnerships</h2>
+    <p style="position:relative;margin:16px 0 0;max-width:640px;font-size:17px;line-height:1.65;color:#E1EEFF">TrueFix is published by Abhishek Shantaram Patel, developer of TrueFix, Rules of the Road and Indecks on Google Play.</p>
+    <div style="position:relative;margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+      <a class="btn" href="mailto:008abhishekpatel@gmail.com" style="text-decoration:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:22px;color:#FFFFFF"><span style="display:block;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#CFE9FF">Email</span><span style="display:block;margin-top:6px;font-size:18px;font-weight:600;word-break:break-all">008abhishekpatel@gmail.com</span></a>
+      <a class="btn" href="tel:+918149610379" style="text-decoration:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:22px;color:#FFFFFF"><span style="display:block;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#CFE9FF">Phone</span><span style="display:block;margin-top:6px;font-size:18px;font-weight:600">+91 81496 10379</span></a>
+      <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:22px"><span style="display:block;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#CFE9FF">Based in</span><span style="display:block;margin-top:6px;font-size:18px;font-weight:600">Nashik, Maharashtra, India</span></div>
+    </div>
+  </div>
+  <footer style="max-width:1240px;margin:48px auto 0;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px;color:#7F93AD">
+    <span>© 2026 TrueFix · thetruefix.in</span>
+    <span>Training aids and decision support only: always follow official publications, your flag administration and the ship's own procedures.</span>
+  </footer>
+</section>
+
+</div>
+</body>
+</html>
